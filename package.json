@@ -1,0 +1,17 @@
+{
+  "name": "catching-duration",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc -p tsconfig.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "types": "dist/index.d.ts",
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}
